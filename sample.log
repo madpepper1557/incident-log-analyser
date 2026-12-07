@@ -1,0 +1,7 @@
+2026-12-03 10:00:00 INFO orders Order received
+2026-12-03 10:00:01 ERROR database Connection timed out
+2026-12-03 10:00:02 ERROR orders Order processing failed
+2026-12-03 10:00:03 INFO orders Order received
+2026-12-03 10:00:04 ERROR database died
+
+something went wrong
